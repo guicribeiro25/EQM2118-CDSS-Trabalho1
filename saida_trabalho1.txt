@@ -1,0 +1,558 @@
+11 planilhas encontradas (nomes curtos dos ensaios):
+
+ - CP 01 - GC 85
+ - CP 01 - GC 85% - REV
+ - CP 01 - GC 95
+ - CP 02 - GC 85%
+ - CP 02 - GC 95%
+ - CP 05 - GC 85%
+ - CP 05 - GC 85% - REV
+ - CP 05 - GC 95%
+ - CP 05 - GC 95% - REV
+ - CP 06 - GC 85%
+ - CP 06 - GC 95%
+Arquivo: CP 01 - GC 85
+
+Aba 'CP1Dados ': 57 linhas x 35 colunas
+Aba 'CP1Consol': 120 linhas x 35 colunas
+Aba 'CP1Cisalham': 14 linhas x 34 colunas
+Aba 'CP1DataCons': 2403 linhas x 10 colunas
+Aba 'CP1DataCis': 7264 linhas x 15 colunas
+Primeiras linhas:
+                  0          1                        2                   3                             4                     5                               6                          7                        8                 9   \
+0  Horizontal cycles  Tempo (s)  Axial Displacement (mm)  Vertical Load (kN)  Horizontal Displacement (mm)  Horizontal Load (kN)  Tempo desde o Início do ensaio  Deformação Cisalhante (%)  Tensão Cisalhante (kPa)  Deformação Axial   
+1                  0  13766.053                  3.85005            3.790324                      -0.00455               0.00213                               0                          0                        0                 0   
+2                  0  13767.052                  3.85005            3.790611                      -0.00455              0.002245                           0.999                          0                 0.559087                 0   
+3                  0   13767.25                   3.8499            3.790755                      -0.00455              0.002015                           1.197                          0                 0.501808         -0.000009   
+4                  0  13767.449                 3.849725            3.790899                       -0.0039               0.00092                           1.396                    0.00402                 0.229114          -0.00002   
+5                  0   13767.65                 3.850225            3.789892                      -0.00455              0.000865                           1.597                          0                 0.215417          0.000011   
+6                  0   13767.85                  3.84955             3.79068                       -0.0042               0.00167                           1.797                   0.002165                 0.415891         -0.000031   
+7                  0   13768.05                  3.85005            3.791469                      -0.00455               0.00305                           1.997                          0                 0.759561                 0   
+
+                           10                             11                12  13                                14  
+0  Poropressão Induzida (kPa)  Tensão Vertical Efetiva (kPa)  Número de Ciclos NaN  Altura no início do cisalhamento  
+1                         NaN                     925.673117                 0 NaN                          16.16995  
+2                   -0.070311                     925.743428          0.007812 NaN                               NaN  
+3                   -0.105479                     925.778596          0.015625 NaN                   Área da amostra  
+4                   -0.140622                     925.813739          0.023438 NaN                               NaN  
+5                    0.105503                     925.567614           0.03125 NaN                               NaN  
+6                   -0.087113                     925.760231          0.039062 NaN                         4015.4766  
+7                   -0.279779                     925.952896          0.046875 NaN                               NaN  
+
+Últimas linhas:
+       0          1         2         3        4         5         6          7          8         9           10          11          12  13   14
+7261  118  14977.052    4.0942  0.380633   3.3744  0.248105  1210.999  20.896478  61.787184  0.015099  832.714887    92.95823  119.866667 NaN  NaN
+7262  118   14977.25  4.079475  0.430469  4.48855  0.276095  1211.197  27.786728  68.757716  0.014188   820.54397  105.129147  119.883333 NaN  NaN
+7263  118  14977.449  4.072275  0.486402   5.4858  0.306965  1211.396  33.954033  76.445471  0.013743  806.883986  118.789131       119.9 NaN  NaN
+Altura no início do cisalhamento (mm): 16.16995
+Área da amostra (mm²): 4015.4766
+
+Tabela arrumada: 7263 linhas x 13 colunas
+
+0
+Horizontal cycles                   int64
+Tempo (s)                         float64
+Axial Displacement (mm)           float64
+Vertical Load (kN)                float64
+Horizontal Displacement (mm)      float64
+Horizontal Load (kN)              float64
+Tempo desde o Início do ensaio    float64
+Deformação Cisalhante (%)         float64
+Tensão Cisalhante (kPa)           float64
+Deformação Axial                  float64
+Poropressão Induzida (kPa)        float64
+Tensão Vertical Efetiva (kPa)     float64
+Número de Ciclos                  float64
+dtype: object
+
+0  Horizontal cycles  Tempo (s)  Axial Displacement (mm)  Vertical Load (kN)  Horizontal Displacement (mm)  Horizontal Load (kN)  Tempo desde o Início do ensaio  Deformação Cisalhante (%)  Tensão Cisalhante (kPa)  Deformação Axial  \
+0                  0  13766.053                  3.85005            3.790324                      -0.00455              0.002130                           0.000                        0.0                 0.000000          0.000000   
+1                  0  13767.052                  3.85005            3.790611                      -0.00455              0.002245                           0.999                        0.0                 0.559087          0.000000   
+2                  0  13767.250                  3.84990            3.790755                      -0.00455              0.002015                           1.197                        0.0                 0.501808         -0.000009   
+
+0  Poropressão Induzida (kPa)  Tensão Vertical Efetiva (kPa)  Número de Ciclos  
+0                         NaN                     925.673117          0.000000  
+1                   -0.070311                     925.743428          0.007812  
+2                   -0.105479                     925.778596          0.015625  
+Resumo dos 11 ensaios lidos (altura e área da amostra):
+
+              ensaio  linhas  colunas  colunas_ignoradas  altura (mm)  área (mm2)
+       CP 01 - GC 85    7263       13                  2    16.169950   4015.4766
+CP 01 - GC 85% - REV    7083       13                  2    15.629900   4015.4302
+       CP 01 - GC 95    7241       13                  2    16.662675   4015.8198
+      CP 02 - GC 85%     821       13                  2    15.280600   4015.9092
+      CP 02 - GC 95%     820       13                  2     1.690057   4016.1058
+      CP 05 - GC 85%    2542       13                  2    15.021675   4016.5384
+CP 05 - GC 85% - REV    1739       13                  2    15.673275   1963.5727
+      CP 05 - GC 95%    1916       13                  2    16.477825   4015.6482
+CP 05 - GC 95% - REV    2842       13                  2    17.002028   1963.9927
+      CP 06 - GC 85%     294       13                 15    15.625325   4015.3015
+      CP 06 - GC 95%     356       13                 15    16.244975   4015.6482
+
+Interpretação: 11 ensaios lidos. Altura muito menor que a dos demais em: ['CP 02 - GC 95%']; área menor que a dos demais em: ['CP 05 - GC 85% - REV', 'CP 05 - GC 95% - REV'].
+Altura gravada e altura corrigida (mm):
+
+              ensaio  altura (mm)  altura corrigida (mm)
+       CP 01 - GC 85    16.169950              16.169950
+CP 01 - GC 85% - REV    15.629900              15.629900
+       CP 01 - GC 95    16.662675              16.662675
+      CP 02 - GC 85%    15.280600              15.280600
+      CP 02 - GC 95%     1.690057              16.900570
+      CP 05 - GC 85%    15.021675              15.021675
+CP 05 - GC 85% - REV    15.673275              15.673275
+      CP 05 - GC 95%    16.477825              16.477825
+CP 05 - GC 95% - REV    17.002028              17.002028
+      CP 06 - GC 85%    15.625325              15.625325
+      CP 06 - GC 95%    16.244975              16.244975
+
+Área anotada x área implícita (mm²), carga vertical e tensão vertical efetiva iniciais:
+
+              ensaio  área (mm2)  área implícita (mm2)  carga vertical inicial (kN)  tensão vert. efetiva inicial (kPa)
+       CP 01 - GC 85      4015.5                4015.5                          3.8                               925.7
+CP 01 - GC 85% - REV      4015.4                4015.4                          4.0                               971.1
+       CP 01 - GC 95      4015.8                4015.8                          4.0                               974.3
+      CP 02 - GC 85%      4015.9                4015.9                          3.9                               953.4
+      CP 02 - GC 95%      4016.1                4016.1                          4.0                               974.7
+      CP 05 - GC 85%      4016.5                4016.5                          3.9                               945.6
+CP 05 - GC 85% - REV      1963.6                1963.6                          1.9                               963.2
+      CP 05 - GC 95%      4015.6                4015.6                          3.8                               929.1
+CP 05 - GC 95% - REV      1964.0                1964.0                          2.0                              1000.8
+      CP 06 - GC 85%      4015.3                4015.3                          3.9                               962.3
+      CP 06 - GC 95%      4015.6                4015.6                          3.8                               939.9
+
+Diâmetro equivalente da amostra (cm): [5.0, 7.15]
+
+Interpretação: a área implícita difere da anotada em no máximo 0.000%; as áreas anotadas são consistentes com as medidas.
+a) Valores ausentes (só as colunas com algum ausente):
+
+0                     Poropressão Induzida (kPa)
+CP 01 - GC 85                                  1
+CP 01 - GC 85% - REV                           1
+CP 01 - GC 95                                  1
+CP 02 - GC 85%                                 1
+CP 02 - GC 95%                                 1
+CP 05 - GC 85%                                 1
+CP 05 - GC 85% - REV                           1
+CP 05 - GC 95%                                 1
+CP 05 - GC 95% - REV                           1
+CP 06 - GC 85%                                 1
+CP 06 - GC 95%                                 1
+
+b) e c) Duplicadas:
+
+                      linhas  linhas totalmente iguais  tempo (s) repetido
+CP 01 - GC 85           7263                         0                   0
+CP 01 - GC 85% - REV    7083                         0                   0
+CP 01 - GC 95           7241                         0                   0
+CP 02 - GC 85%           821                         0                   0
+CP 02 - GC 95%           820                         0                   0
+CP 05 - GC 85%          2542                         0                   0
+CP 05 - GC 85% - REV    1739                         0                   0
+CP 05 - GC 95%          1916                         0                   0
+CP 05 - GC 95% - REV    2842                         0                   0
+CP 06 - GC 85%           294                         0                   0
+CP 06 - GC 95%           356                         0                   0
+
+d) Linhas duplicadas em todas as abas dos 11 arquivos: 0
+
+e) Linhas quase repetidas (separadas da anterior por menos de 0,05 s), mantidas:
+
+                      linhas  linhas quase repetidas  % das linhas  com medidas iguais às da anterior
+CP 01 - GC 85           7263                    1209          16.6                                 11
+CP 01 - GC 85% - REV    7083                    1177          16.6                                  9
+CP 01 - GC 95           7241                    1206          16.7                                  9
+CP 02 - GC 85%           821                     135          16.4                                  2
+CP 02 - GC 95%           820                     135          16.5                                  0
+CP 05 - GC 85%          2542                     422          16.6                                  3
+CP 05 - GC 85% - REV    1739                     289          16.6                                  3
+CP 05 - GC 95%          1916                     319          16.6                                  1
+CP 05 - GC 95% - REV    2842                     471          16.6                                 13
+CP 06 - GC 85%           294                      48          16.3                                  0
+CP 06 - GC 95%           356                      59          16.6                                  0
+
+Interpretação: 11 valores ausentes no total (coluna: Poropressão Induzida (kPa)) e 0 registros duplicados em todo o conjunto. As linhas quase repetidas (16 a 17% das linhas) são mantidas: não são duplicatas exatas e não afetam N, que é contado pelo tempo.
+Valores ausentes por ensaio, antes e depois do preenchimento:
+
+CP 01 - GC 85          ausentes antes: 1 | depois: 0
+CP 01 - GC 85% - REV   ausentes antes: 1 | depois: 0
+CP 01 - GC 95          ausentes antes: 1 | depois: 0
+CP 02 - GC 85%         ausentes antes: 1 | depois: 0
+CP 02 - GC 95%         ausentes antes: 1 | depois: 0
+CP 05 - GC 85%         ausentes antes: 1 | depois: 0
+CP 05 - GC 85% - REV   ausentes antes: 1 | depois: 0
+CP 05 - GC 95%         ausentes antes: 1 | depois: 0
+CP 05 - GC 95% - REV   ausentes antes: 1 | depois: 0
+CP 06 - GC 85%         ausentes antes: 1 | depois: 0
+CP 06 - GC 95%         ausentes antes: 1 | depois: 0
+
+Interpretação: 0 valores ausentes restantes nos 11 ensaios.
+Fator de correção (altura errada / altura certa): 0.1000
+Deformação Cisalhante (%): valor máximo em módulo 842.9 -> 84.29
+Deformação Axial: valor máximo em módulo 0.2243 -> 0.02243
+Altura implícita após a correção: 16.71 mm (altura corrigida: 16.90 mm)
+
+Interpretação: a altura implícita difere da corrigida em 1.2%, o que confirma que a escala das deformações foi restaurada.
+Conferência final das tabelas dos 11 ensaios:
+
+              ensaio  colunas iguais  só números  ausentes  duplicadas  tempo crescente  Horizontal cycles, máx. (contador do lab.)  Número de Ciclos, máx. (contador do lab.)
+       CP 01 - GC 85            True        True         0           0             True                                         118                                      119.9
+CP 01 - GC 85% - REV            True        True         0           0             True                                         117                                      116.9
+       CP 01 - GC 95            True        True         0           0             True                                         119                                      119.5
+      CP 02 - GC 85%            True        True         0           0             True                                          12                                       12.0
+      CP 02 - GC 95%            True        True         0           0             True                                          12                                       12.0
+      CP 05 - GC 85%            True        True         0           0             True                                          41                                       41.0
+CP 05 - GC 85% - REV            True        True         0           0             True                                          27                                       27.6
+      CP 05 - GC 95%            True        True         0           0             True                                          30                                       30.5
+CP 05 - GC 95% - REV            True        True         0           0             True                                          46                                       46.0
+      CP 06 - GC 85%            True        True         0           0             True                                           3                                        3.0
+      CP 06 - GC 95%            True        True         0           0             True                                           4                                        4.0
+
+Interpretação: todas as verificações passam nos 11 ensaios; os dados estão prontos para a análise.
+Resumo estatístico da tensão cisalhante (CP 01 - GC 85):
+
+count    7263.00
+mean        1.95
+std        69.48
+min      -140.65
+25%       -69.87
+50%         4.68
+75%        73.36
+max       101.15
+Name: Tensão Cisalhante (kPa), dtype: float64
+
+Interpretação: os valores vão de -140.6 a 101.2 kPa, com média perto de zero (1.9 kPa): a carga oscila entre positivo e negativo.
+Q1 = -69.9 | Q3 = 73.4 | amplitude interquartil = 143.2
+Limites dos bigodes: -284.7 a 288.2
+Pontos fora dos limites: 0 de 7263
+
+Interpretação: nenhum candidato a outlier; os limites ficam bem além dos dados. Para uma variável que oscila por construção, a regra é pouco sensível.
+
+Poropressão Induzida (kPa)
+  Q1 = 399.75 | Q3 = 582.94 | limites dos bigodes: 124.96 a 857.73
+  Minimo = -1.26 | maximo = 901.46
+  Pontos fora dos limites: 129 de 7263
+  Aparecem entre os ciclos 0.0 e 119.8 (contador do laboratório)
+
+Deformação Cisalhante (%)
+  Q1 = -1.65 | Q3 = 1.82 | limites dos bigodes: -6.86 a 7.02
+  Minimo = -29.20 | maximo = 33.95
+  Pontos fora dos limites: 173 de 7263
+  Aparecem entre os ciclos 116.4 e 119.9 (contador do laboratório)
+
+Interpretação: na deformação cisalhante, 173 candidatos entre os ciclos 116.4 e 119.9 (só no trecho final do ensaio, que termina no ciclo 119.9, pelo contador do laboratório). Na poropressão, 129 candidatos entre os ciclos 0.0 e 119.8 (nas pontas: início e fim do ensaio).
+Candidatos a outlier (regra de Tukey) por ensaio e variável; 'max abs' = maior valor em módulo:
+
+              ensaio  linhas  poropressão: fora  poropressão: % do ensaio  poropressão: máx. abs poropressão: ciclos (contador do lab.)  deformação: fora  deformação: % do ensaio  deformação: máx. abs deformação: ciclos (contador do lab.)  tensão: fora  tensão: % do ensaio  tensão: máx. abs tensão: ciclos (contador do lab.)
+       CP 01 - GC 85    7263                129                       1.8                  901.5                            0.0 a 119.8               173                      2.4                  34.0                         116.4 a 119.9             0                  0.0             140.6                                 -
+CP 01 - GC 85% - REV    7083                 77                       1.1                  947.1                              0.0 a 0.6               243                      3.4                  64.5                         111.9 a 116.9             0                  0.0             103.8                                 -
+       CP 01 - GC 95    7241                111                       1.5                  960.6                            0.0 a 119.3               228                      3.1                  86.5                         114.4 a 119.5             0                  0.0             104.2                                 -
+      CP 02 - GC 85%     821                  0                       0.0                  924.3                                      -               116                     14.1                  97.1                            9.9 a 12.0             0                  0.0             160.2                                 -
+      CP 02 - GC 95%     820                  0                       0.0                  933.6                                      -                85                     10.4                  84.3                           10.0 a 12.0             0                  0.0             162.7                                 -
+      CP 05 - GC 85%    2542                  0                       0.0                  911.1                                      -               201                      7.9                  62.8                           36.9 a 41.0             0                  0.0             137.9                                 -
+CP 05 - GC 85% - REV    1739                  0                       0.0                  935.4                                      -               156                      9.0                  94.9                           24.4 a 27.6             0                  0.0             131.6                                 -
+      CP 05 - GC 95%    1916                 84                       4.4                  907.3                              0.0 a 0.6               202                     10.5                  89.0                           26.4 a 30.5             0                  0.0             126.2                                 -
+CP 05 - GC 95% - REV    2842                 17                       0.6                 1054.6                            44.7 a 45.8               144                      5.1                  73.7                           42.9 a 46.0             0                  0.0             125.5                                 -
+      CP 06 - GC 85%     294                  0                       0.0                  909.8                                      -                53                     18.0                  67.9                             1.9 a 3.0             0                  0.0             178.2                                 -
+      CP 06 - GC 95%     356                  0                       0.0                  896.4                                      -                78                     21.9                  85.7                             2.4 a 4.0             0                  0.0             185.4                                 -
+
+Interpretação: a deformação cisalhante tem candidatos em 11 dos 11 ensaios, 96% deles nos 20% finais do ensaio; a tensão cisalhante, em 0.
+
+Maior |gama| até 80% do ensaio e depois (contador do laboratório):
+
+              ensaio  |gama| máx. até 80% do ensaio (%)  |gama| máx. depois de 80% (%)
+       CP 01 - GC 85                                2.7                           34.0
+CP 01 - GC 85% - REV                                3.0                           64.5
+       CP 01 - GC 95                                2.4                           86.5
+      CP 02 - GC 85%                               10.7                           97.1
+      CP 02 - GC 95%                                7.6                           84.3
+      CP 05 - GC 85%                                5.1                           62.8
+CP 05 - GC 85% - REV                                3.0                           94.9
+      CP 05 - GC 95%                                5.3                           89.0
+CP 05 - GC 95% - REV                                2.3                           73.7
+      CP 06 - GC 85%                               18.9                           67.9
+      CP 06 - GC 95%                               61.6                           85.7
+
+Interpretação: até 80% do ensaio o maior |gama| vai de 2.3% a 61.6%; depois chega a 34% a 97%: a deformação dispara no trecho final. Deformam muito antes de 80% do ensaio (|gama| > 15%): ['CP 06 - GC 85%', 'CP 06 - GC 95%'].
+Contagem de ciclos por ensaio: contador do laboratório x contagem pelo tempo
+
+              ensaio  1º pico de tensão (s)  período medido (s)  N final, contador do laboratório  N final, pelo tempo
+       CP 01 - GC 85                   12.0                10.0                            119.90               120.19
+CP 01 - GC 85% - REV                   12.2                10.0                            116.90               117.21
+       CP 01 - GC 95                   12.2                10.0                            119.53               119.79
+      CP 02 - GC 85%                   17.0                10.0                             12.03                12.33
+      CP 02 - GC 95%                   17.0                10.0                             12.03                12.31
+      CP 05 - GC 85%                   14.6                10.0                             40.98                41.25
+CP 05 - GC 85% - REV                   14.6                10.0                             27.60                27.85
+      CP 05 - GC 95%                   14.6                10.0                             30.55                30.79
+CP 05 - GC 95% - REV                   14.6                10.0                             45.98                46.27
+      CP 06 - GC 85%                   19.6                10.0                              3.02                 3.27
+      CP 06 - GC 95%                   17.2                10.0                              4.05                 4.53
+
+Interpretação: o período medido entre picos é de 10.0 s em todos os ensaios (confirma T = 10 s). Ao fim do ensaio, o contador do laboratório subestima o número de ciclos em 0.24 a 0.48 ciclo.
+Ciclo de ruptura N por critério (NaN = o critério nunca é atingido):
+
+              ensaio  ru máximo  N (ru >= 0,95) - principal  N (gDA >= 7,5%) - sensibilidade  razão gDA / ru
+       CP 01 - GC 85       0.97                      118.53                           113.27            0.96
+CP 01 - GC 85% - REV       0.98                      114.53                           108.25            0.95
+       CP 01 - GC 95       0.99                      117.03                           112.25            0.96
+      CP 02 - GC 85%       0.97                       11.03                             5.77            0.52
+      CP 02 - GC 95%       0.96                       12.03                             6.77            0.56
+      CP 05 - GC 85%       0.96                       39.55                            32.25            0.82
+CP 05 - GC 85% - REV       0.97                       27.05                            23.77            0.88
+      CP 05 - GC 95%       0.98                       28.51                            21.75            0.76
+CP 05 - GC 95% - REV       1.05                       44.53                            42.27            0.95
+      CP 06 - GC 85%       0.94                         NaN                             0.41             NaN
+      CP 06 - GC 95%       0.95                        4.27                             0.25            0.06
+
+Interpretação: a razão N(gDA) / N(ru) vai de 0.06 a 0.96 (menor que 1: o critério gDA indica a ruptura antes do ru). Ensaios que nunca atingem ru >= 0,95: ['CP 06 - GC 85%'].
+
+ru > 1 em CP 05 - GC 95% - REV: 15 pontos, entre N = 45.03 e 46.09; a ruptura (ru >= 0.95) ocorre em N = 44.53.
+Interpretação: os pontos com ru > 1 vêm depois da ruptura; não entram no cálculo de N nem de CSR.
+
+Amplitude de base de gama nos ciclos 2 a 5, antes da ruptura por gDA:
+
+                      amplitude de base de gama (±%)  meio-ciclos usados
+CP 01 - GC 85                                   1.81                   6
+CP 01 - GC 85% - REV                            2.05                   6
+CP 01 - GC 95                                   1.98                   6
+CP 02 - GC 85%                                  3.42                   6
+CP 02 - GC 95%                                  3.22                   6
+CP 05 - GC 85%                                  2.67                   6
+CP 05 - GC 85% - REV                            1.69                   6
+CP 05 - GC 95%                                  2.42                   6
+CP 05 - GC 95% - REV                            1.47                   6
+CP 06 - GC 85%                                   NaN                   0
+CP 06 - GC 95%                                   NaN                   0
+
+Interpretação: a amplitude de base de gama vai de ±1.5% a ±3.4%. O limiar de gDA (7.5%) equivale a ±3.75%, acima dessa faixa; a margem é menor no CP 02 - GC 85% (±3.4%). Sem ciclos 2 a 5 antes da ruptura por gDA: ['CP 06 - GC 85%', 'CP 06 - GC 95%'].
+
+Robustez do N de ruptura (diferença máxima, em ciclos, entre os ensaios):
+  limiar de picos de deformação (0,5% e 2%, contra 1%), critério gDA: 0.00
+  limiar de picos de tensão (20 e 40 kPa, contra 30 kPa), critério ru: 0.00
+  sem as linhas quase repetidas (Passo 6), critério ru: 0.00
+Interpretação: o N de ruptura praticamente não depende dos limiares de detecção de picos nem das linhas quase repetidas.
+
+Sensibilidade ao limite de ru: com 0.90 em vez de 0.95, o N varia de -35% (CP 06 - GC 95%) a -2% (CP 01 - GC 95).
+Interpretação: o limite de ru não é neutro (o N muda mais nos ensaios curtos); por isso ele é uma decisão registrada, justificada acima, e o critério gDA acompanha como sensibilidade.
+
+CSR medido - ru >= 0,95 (principal)
+              ensaio      N   CSR  no ajuste
+       CP 01 - GC 85 118.53 0.105       True
+CP 01 - GC 85% - REV 114.53 0.101       True
+       CP 01 - GC 95 117.03 0.102       True
+      CP 02 - GC 85%  11.03 0.156       True
+      CP 02 - GC 95%  12.03 0.153       True
+      CP 05 - GC 85%  39.55 0.131       True
+CP 05 - GC 85% - REV  27.05 0.129       True
+      CP 05 - GC 95%  28.51 0.132       True
+CP 05 - GC 95% - REV  44.53 0.124       True
+      CP 06 - GC 85%    NaN   NaN      False
+      CP 06 - GC 95%   4.27 0.175      False
+
+CSR medido - gDA >= 7,5% (sensibilidade)
+              ensaio      N   CSR  no ajuste
+       CP 01 - GC 85 113.27 0.105       True
+CP 01 - GC 85% - REV 108.25 0.101       True
+       CP 01 - GC 95 112.25 0.102       True
+      CP 02 - GC 85%   5.77 0.156       True
+      CP 02 - GC 95%   6.77 0.153       True
+      CP 05 - GC 85%  32.25 0.131       True
+CP 05 - GC 85% - REV  23.77 0.129       True
+      CP 05 - GC 95%  21.75 0.131       True
+CP 05 - GC 95% - REV  42.27 0.124       True
+      CP 06 - GC 85%   0.41   NaN      False
+      CP 06 - GC 95%   0.25   NaN      False
+
+Ajuste CSR = a * N^(-b), sem os CP 06 (CSR(15) lei de potência = valor da curva em N = 15):
+                                 a      b     R²    n  N mínimo  CSR(15) lei de potência
+ru >= 0,95 (principal)       0.237  0.174  0.976  9.0     11.03                    0.148
+gDA >= 7,5% (sensibilidade)  0.203  0.141  0.969  9.0      5.77                    0.139
+CSR(15) lei de potência: ru - gDA = +0.009 (+6.7%)
+
+Interpretação: pela lei de potência, CSR(15) = 0.148 no critério ru e 0.139 no gDA. O menor N usado no ajuste é 11.0; N = 15 está dentro da faixa medida.
+O expoente b = 0.174 significa que dobrar N reduz o CSR em 11%. Níveis de CSR (média por CP): CP 01 = 0.103, CP 02 = 0.154, CP 05 = 0.129, CP 06 = 0.175.
+Índice de vazios após a consolidação: e_c (a) = principal, e_c (b) = comparação:
+
+                      GC (%)     e0  H0 (mm)  recalque (a) (mm)  recalque (b) (mm)  e_c (a)  e_c (b)  e_c (b) - (a)
+ensaio                                                                                                             
+CP 01 - GC 85         85.065  1.393    20.02              3.689              3.850    0.952    0.933         -0.019
+CP 01 - GC 85% - REV  85.064  1.393    20.02              4.231              4.388    0.887    0.869         -0.019
+CP 01 - GC 95         95.089  1.141    20.02              3.313              3.356    0.787    0.782         -0.005
+CP 02 - GC 85%        85.109  1.392    20.02              4.560              4.741    0.847    0.825         -0.022
+CP 02 - GC 95%        95.068  1.141    20.02              3.119              3.190    0.808    0.800         -0.007
+CP 05 - GC 85%        85.013  1.395    20.02              4.891              5.717    0.810    0.711         -0.099
+CP 05 - GC 85% - REV  85.133  1.391    20.00              4.327              4.627    0.874    0.838         -0.036
+CP 05 - GC 95%        94.953  1.144    20.02              3.247              3.542    0.796    0.765         -0.032
+CP 05 - GC 95% - REV  95.137  1.140    20.00              2.998              2.998    0.819    0.819         -0.000
+CP 06 - GC 85%        84.941  1.397    20.02              4.319              4.394    0.879    0.871         -0.009
+CP 06 - GC 95%        94.943  1.144    20.02              4.128              4.285    0.702    0.685         -0.017
+
+Maior diferença em e_c entre (b) e (a): 0.099 (CP 05 - GC 85%)
+
+Interpretação: e_c (a) vai de 0.81 a 0.95 no GC 85% e de 0.70 a 0.82 no GC 95%; as faixas se sobrepõem, ou seja, o GC nominal e o e_c carregam informações diferentes.
+a) Altura no início do cisalhamento x convenção do recalque:
+                      altura gravada (mm)  H0 - (a) (mm)  H0 - (b) (mm)          bate com  efeito em gamma (%)
+ensaio                                                                                                        
+CP 01 - GC 85                      16.170         16.331         16.170               (b)                0.998
+CP 01 - GC 85% - REV               15.630         15.789         15.632               (b)                1.018
+CP 01 - GC 95                      16.663         16.707         16.664               (b)                0.267
+CP 02 - GC 85%                     15.281         15.460         15.279               (b)                1.176
+CP 02 - GC 95%                     16.901         16.901         16.830               (a)               -0.000
+CP 05 - GC 85%                     15.022         15.129         14.303           nenhuma                0.714
+CP 05 - GC 85% - REV               15.673         15.673         15.373               (a)                0.000
+CP 05 - GC 95%                     16.478         16.773         16.478               (b)                1.792
+CP 05 - GC 95% - REV               17.002         17.002         17.002  (a) e (b) iguais                0.000
+CP 06 - GC 85%                     15.625         15.701         15.626               (b)                0.482
+CP 06 - GC 95%                     16.245         15.892         15.735           nenhuma               -2.174
+
+   Contagem: {'(b)': 6, '(a)': 2, 'nenhuma': 2, '(a) e (b) iguais': 1}
+   Maior efeito estimado em gamma: 2.2%
+
+b) Índices de vazios finais do laboratório (ignorados):
+               e final do laboratório  e_c (a) pela formula  massa seca inicial (g)  massa seca final (g)
+ensaio                                                                                                   
+CP 01 - GC 85                   0.746                 0.952                 113.166                87.881
+CP 01 - GC 95                   0.677                 0.787                 126.501                99.158
+
+Interpretação: a altura gravada pelo laboratório não segue uma única convenção ({'(b)': 6, '(a)': 2, 'nenhuma': 2, '(a) e (b) iguais': 1}); o efeito estimado em gamma é de até 2.2%. Os índices de vazios finais do laboratório usam massa seca final cerca de 22% menor que a inicial e foram ignorados.
+Base da análise (9 ensaios): N pelo critério ru >= 0,95, CSR, GC (%), e_c e logaritmos:
+
+                           N    CSR  GC (%)  e_c (a)  e_c (b)   ln N  ln CSR
+ensaio                                                                      
+CP 01 - GC 85         118.53  0.105  85.065    0.952    0.933  4.775  -2.255
+CP 01 - GC 85% - REV  114.53  0.101  85.064    0.887    0.869  4.741  -2.288
+CP 01 - GC 95         117.03  0.102  95.089    0.787    0.782  4.762  -2.282
+CP 02 - GC 85%         11.03  0.156  85.109    0.847    0.825  2.401  -1.856
+CP 02 - GC 95%         12.03  0.153  95.068    0.808    0.800  2.487  -1.880
+CP 05 - GC 85%         39.55  0.131  85.013    0.810    0.711  3.678  -2.030
+CP 05 - GC 85% - REV   27.05  0.129  85.133    0.874    0.838  3.298  -2.050
+CP 05 - GC 95%         28.51  0.132  94.953    0.796    0.765  3.350  -2.026
+CP 05 - GC 95% - REV   44.53  0.124  95.137    0.819    0.819  3.796  -2.086
+
+Correlações simples (9 ensaios, p-valor exato por permutação):
+
+   y                    x  Pearson  p Pearson  Spearman  p Spearman  Kendall  p Kendall
+   N                  CSR   -0.939      0.000    -0.883       0.003   -0.722      0.006
+   N               GC (%)   -0.133      0.832    -0.067       0.880    0.000      1.000
+   N              e_c (a)    0.432      0.258     0.183       0.644    0.167      0.612
+   N e_c (b) [comparação]    0.473      0.207     0.233       0.552    0.167      0.612
+ln N                  CSR   -0.988      0.000    -0.883       0.003   -0.722      0.006
+ln N               GC (%)   -0.103      0.888    -0.067       0.880    0.000      1.000
+ln N              e_c (a)    0.361      0.346     0.183       0.644    0.167      0.612
+ln N e_c (b) [comparação]    0.348      0.366     0.233       0.552    0.167      0.612
+
+Interpretação: ln N tem forte correlação com o CSR (Pearson -0.99; Spearman -0.88, p = 0.003). Com GC e e_c, a maior correlação em módulo é 0.43 (menor p = 0.26): nenhuma relação detectada com N.
+
+Correlações entre as variáveis explicativas (para ver sobreposição):
+  y       x  Pearson  p Pearson  Spearman  p Spearman  Kendall  p Kendall
+CSR  GC (%)    0.082      0.940     0.050       0.912    0.056      0.919
+CSR e_c (a)   -0.363      0.341    -0.283       0.463   -0.222      0.477
+     y       x  Pearson  p Pearson  Spearman  p Spearman  Kendall  p Kendall
+GC (%) e_c (a)     -0.7       0.03     -0.55       0.133   -0.389       0.18
+
+Interpretação: o GC e o e_c se sobrepõem em parte (Pearson -0.70, p = 0.03); o CSR é independente do GC (Pearson 0.08), como esperado pelo desenho dos ensaios. O sinal de e_c com ln N (Pearson +0.36) é positivo (amostra mais fofa aguentando mais ciclos), contrário ao esperado, mas não significativo (p = 0.35) e confundido pelo CSR.
+Ajuste: ln N = -8.011 + -5.620 * ln CSR   (R² = 0.976, n = 9)
+                      GC (%)  e_c (a)    CSR       N   ln N  ln N previsto  resíduo  fator exp(resíduo)
+ensaio                                                                                                 
+CP 01 - GC 85         85.065    0.952  0.105  118.53  4.775          4.659    0.117               1.124
+CP 01 - GC 85% - REV  85.064    0.887  0.101  114.53  4.741          4.848   -0.107               0.899
+CP 01 - GC 95         95.089    0.787  0.102  117.03  4.762          4.812   -0.049               0.952
+CP 02 - GC 85%        85.109    0.847  0.156   11.03  2.401          2.421   -0.021               0.979
+CP 02 - GC 95%        95.068    0.808  0.153   12.03  2.487          2.553   -0.065               0.937
+CP 05 - GC 85%        85.013    0.810  0.131   39.55  3.678          3.397    0.280               1.323
+CP 05 - GC 85% - REV  85.133    0.874  0.129   27.05  3.298          3.510   -0.212               0.809
+CP 05 - GC 95%        94.953    0.796  0.132   28.51  3.350          3.375   -0.025               0.976
+CP 05 - GC 95% - REV  95.137    0.819  0.124   44.53  3.796          3.714    0.082               1.086
+
+Interpretação: o ajuste explica 97.6% da variação de ln N; o N observado fica entre -19% e +32% do N previsto pela curva.
+
+Correlação do RESÍDUO com GC e e_c (p-valor exato por permutação):
+
+      y                    x  Pearson  p Pearson  Spearman  p Spearman  Kendall  p Kendall
+residuo               GC (%)   -0.099      0.830    -0.217       0.581   -0.167      0.612
+residuo              e_c (a)   -0.061      0.871     0.000       1.000    0.000      1.000
+residuo e_c (b) [comparação]   -0.305      0.423    -0.267       0.493   -0.222      0.477
+
+Interpretação: com n = 9 ensaios, só correlações com |r| > 0.67 seriam significativas a 5%.
+As correlações do resíduo com GC e com e_c ficaram abaixo desse limite (maior |r| = 0.30).
+Conclusão: efeito da densidade NÃO DETECTADO com 9 ensaios; isso NÃO significa que a densidade não importa (o teste tem pouco poder para efeitos menores).
+Consequência: GC 85/95 e REV são tratados como réplicas do mesmo nível de CSR no Passo 22 (hipótese de trabalho, não prova).
+
+ru >= 0,95 (principal)
+       n  N (média geom.)  CSR (média geom.)
+nivel                                       
+CP 02  2           11.519              0.154
+CP 05  4           34.138              0.129
+CP 01  3          116.685              0.103
+  Pares de pontos fora da ordem esperada (entre os 9): 3
+  N = 15 dentro do intervalo das médias (11.5 a 116.7)? sim
+
+gDA >= 7,5% (sensibilidade)
+       n  N (média geom.)  CSR (média geom.)
+nivel                                       
+CP 02  2            6.250              0.154
+CP 05  4           28.974              0.129
+CP 01  3          111.235              0.103
+  Pares de pontos fora da ordem esperada (entre os 9): 3
+  N = 15 dentro do intervalo das médias (6.2 a 111.2)? sim
+
+CSR(15) pelo PCHIP e pela lei de potência:
+                             CSR(15) PCHIP  CSR(15) lei de potência  PCHIP - potência  diferença (%)
+ru >= 0,95 (principal)              0.1481                   0.1478            0.0002         0.1530
+gDA >= 7,5% (sensibilidade)         0.1405                   0.1386            0.0020         1.4271
+
+Interpretação: o CSR(15) pelo PCHIP é 0.148 (critério ru) e 0.141 (gDA); a interpolação PCHIP e a lei de potência diferem em no máximo 1.4%.
+
+Diferença entre critérios (PCHIP): ru - gDA = +0.0075 (+5.3%)
+
+Sensibilidade: CSR(15) pelo PCHIP sem os 3 ensaios REV (6 ensaios, mesmos 3 níveis de CSR):
+  ru >= 0,95 (principal): 0.1490 (com REV: 0.1481; diferença +0.63%)
+  gDA >= 7,5% (sensibilidade): 0.1411 (com REV: 0.1405; diferença +0.39%)
+Interpretação: excluir os REV muda o CSR(15) em até 0.6%, contra 5.3% do efeito da escolha do critério: a decisão de incluir os REV é pouco relevante para o resultado.
+Níveis: ['CP 01', 'CP 02', 'CP 05'] | combinações exatas: 27.648
+                             CSR(15) Passo 22  mediana    2,5%   97,5%  largura (% da mediana)  combinações válidas  valores distintos
+criterio                                                                                                                              
+ru >= 0,95 (principal)                 0.1481   0.1480  0.1461  0.1501                  2.6810                27648               1049
+gDA >= 7,5% (sensibilidade)            0.1405   0.1405  0.1378  0.1436                  4.1515                27648               1050
+
+Contribuição de cada nível para a variação do CSR(15) (só ele é reamostrado):
+                   critério nível reamostrado  ensaios  desvio padrão do CSR(15)  valores distintos
+     ru >= 0,95 (principal)             CP 01        3                   0.00011                 10
+     ru >= 0,95 (principal)             CP 02        2                   0.00034                  3
+     ru >= 0,95 (principal)             CP 05        4                   0.00094                 35
+gDA >= 7,5% (sensibilidade)             CP 01        3                   0.00017                 10
+gDA >= 7,5% (sensibilidade)             CP 02        2                   0.00013                  3
+gDA >= 7,5% (sensibilidade)             CP 05        4                   0.00144                 35
+Desvio padrão com todos os níveis reamostrados: ru >= 0,95 (principal): 0.00101 | gDA >= 7,5% (sensibilidade): 0.00146
+
+Diferença entre critérios (mesma combinação), CSR(15) ru >= 0,95 (principal) - gDA >= 7,5% (sensibilidade):
+  mediana = +0.0075 | intervalo 2,5% a 97,5% = +0.0061 a +0.0088
+  fração das combinações em que ru > gDA: 1.000
+
+Interpretação: CSR(15) = 0.148 (intervalo 0.146 a 0.150) pelo critério ru e 0.141 (0.138 a 0.144) pelo gDA. O intervalo cobre só a variação entre ensaios repetidos, não erros sistemáticos do equipamento.
+CONCLUSÕES
+
+1) Tratamento e exploração dos dados (Etapas 1 e 2)
+   11 valores ausentes preenchidos (poropressão inicial = 0), 1 altura corrigida (CP 02 - GC 95%) e nenhuma linha removida.
+   As linhas quase repetidas (16 a 17% das linhas) foram mantidas: removê-las muda o N de ruptura em no máximo 0.00 ciclo (Passo 16).
+   Os candidatos a outlier de deformação ficam no trecho final (96% nos 20% finais); como N e CSR usam só dados até a ruptura, não os afetam.
+
+2) CSR em 15 ciclos (intensidade de carregamento que leva a amostra à ruptura em 15 ciclos)
+   Critério ru >= 0,95 (principal): 0.148, intervalo de 2,5% a 97,5% = 0.146 a 0.150
+   Critério gDA >= 7,5% (sensibilidade): 0.141, intervalo = 0.138 a 0.144
+   Pela lei de potência (conferência por outro método, não totalmente independente), os valores são próximos: 0.148 (ru) e 0.139 (gDA).
+   Sem os 3 REV, o CSR(15) muda +0.6% (ru) e +0.4% (gDA).
+
+3) Efeito da escolha do critério de ruptura
+   No CSR(15), o critério ru fica +0.0075 (+5.3%) acima do gDA, em 100% das reamostragens: a escolha do critério pesa mais que a variação entre ensaios repetidos.
+
+4) Correlações
+   N depende fortemente do CSR (ln N x CSR: Pearson -0.99, Spearman -0.88).
+   Efeito da densidade (GC e e_c): NÃO DETECTADO com 9 ensaios (maior |r| do resíduo = 0.30; só |r| > 0.67 seria significativo). Isso não significa que a densidade não importe.
+
+5) Limitações
+   - Só 9 ensaios em 3 níveis de CSR (os CP 06 ficam fora do ajuste).
+   - O intervalo do CSR(15) cobre só a variação entre ensaios repetidos, não erros sistemáticos do equipamento.
+   - A altura no início do cisalhamento gravada pelo laboratório não segue sempre a mesma convenção (efeito em gamma de até 2.2%).
+   - Os ensaios repetidos (REV) foram incluídos nas médias (excluí-los muda o CSR(15) em até 0.6%); os dois REV do CP 05 usaram amostra de 5 cm de diâmetro (os demais, 7.15 cm), então não são réplicas exatas.
+   - Com 9 ensaios, a falta de correlação com a densidade significa 'não detectada', e não 'inexistente'.
